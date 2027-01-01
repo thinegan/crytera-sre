@@ -520,7 +520,7 @@ The repository is organized into the following documentation areas:
 Complete repository layout:
 
 ```text
-homelab-sre/
+crytera-sre/
 ├── 01-architecture/
 │   ├── mailcampdev.md
 │   ├── On-Premises.md
